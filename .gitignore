@@ -1,0 +1,33 @@
+# Java build output
+/out/
+/build/
+/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Local configuration and credentials
+.env
+.env.*
+.aws/
+.ssh/
+credentials.json
+secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# IDE and temporary files
+.idea/
+.vscode/
+*.iml
+*.log
+*.tmp
+*.swp
+*~
+Thumbs.db
+.DS_Store
